@@ -1,0 +1,41 @@
+{
+  "places": [
+    { "id": "interieur", "label": "Intérieur (pièce lumineuse)" },
+    { "id": "fenetre", "label": "Rebord de fenêtre" },
+    { "id": "exterieur", "label": "Extérieur (jardin)" },
+    { "id": "balcon", "label": "Balcon ou terrasse" },
+    { "id": "terrarium", "label": "Terrarium" },
+    { "id": "serre", "label": "Serre" }
+  ],
+  "levels": [
+    { "id": 1, "label": "Faible expérience" },
+    { "id": 2, "label": "Niveau intermédiaire" },
+    { "id": 3, "label": "Passionné" }
+  ],
+  "genres": [
+    { "id": "dionee", "name": "Dionée", "url": "/dionee/", "level": 1,
+      "places": { "interieur": "cond", "fenetre": "cond", "exterieur": "ok", "balcon": "ok", "terrarium": "cond", "serre": "cond" },
+      "notes": { "interieur": "possible avec une lumière très forte (fenêtre bien exposée ou lampe LED) et un repos hivernal frais", "fenetre": "uniquement sur une fenêtre très ensoleillée", "exterieur": "bien adaptée en saison chaude ; protéger le pot du gel profond", "balcon": "bien adaptée en plein soleil ; prévoir la protection hivernale", "terrarium": "délicate : lumière forte et air renouvelé nécessaires", "serre": "possible en serre froide ; éviter la surchauffe" } },
+    { "id": "sarracenia", "name": "Sarracenia", "url": "/sarracenia/", "level": 1,
+      "places": { "interieur": "no", "fenetre": "cond", "exterieur": "ok", "balcon": "ok", "terrarium": "no", "serre": "cond" },
+      "notes": { "interieur": "peu adaptée : trop sombre en pièce", "fenetre": "seulement pour les petites espèces sur une fenêtre très ensoleillée", "exterieur": "le cas idéal : plein soleil, eau pure, hiver frais", "balcon": "très bien adaptée ; pot profond et soucoupe pleine", "terrarium": "peu adaptée à la plupart des espèces", "serre": "possible en serre froide non surchauffée" } },
+    { "id": "drosera", "name": "Drosera (capensis, aliciae…)", "url": "/drosera/", "level": 1,
+      "places": { "interieur": "ok", "fenetre": "ok", "exterieur": "cond", "balcon": "cond", "terrarium": "ok", "serre": "ok" },
+      "notes": { "interieur": "adaptée près d'une fenêtre claire ou sous lampe", "fenetre": "très bien adaptée pour Drosera capensis et aliciae", "exterieur": "possible en été ; rentrer ou protéger en cas de froid", "balcon": "possible en saison douce", "terrarium": "adaptée aux petites espèces avec lumière suffisante", "serre": "adaptée" } },
+    { "id": "nepenthes", "name": "Nepenthes × ventrata", "url": "/nepenthes-ventrata/", "level": 2,
+      "places": { "interieur": "cond", "fenetre": "cond", "exterieur": "no", "balcon": "cond", "terrarium": "cond", "serre": "ok" },
+      "notes": { "interieur": "possible avec une lumière vive filtrée, une température douce et une humidité correcte", "fenetre": "possible sur fenêtre lumineuse sans soleil brûlant", "exterieur": "à éviter hors période chaude", "balcon": "seulement en été chaud", "terrarium": "possible pour petits sujets avec ventilation", "serre": "bien adapté en serre tempérée à chaude" } },
+    { "id": "pinguicula", "name": "Pinguicula mexicaines", "url": "/pinguicula/", "level": 1,
+      "places": { "interieur": "ok", "fenetre": "ok", "exterieur": "cond", "balcon": "cond", "terrarium": "ok", "serre": "ok" },
+      "notes": { "interieur": "bien adaptée près d'une fenêtre claire", "fenetre": "très bien adaptée, sans soleil brûlant", "exterieur": "possible à l'abri en été", "balcon": "à l'abri du soleil direct brûlant et du froid", "terrarium": "adaptée avec aération", "serre": "adaptée" } },
+    { "id": "utricularia", "name": "Utricularia", "url": "/utricularia/", "level": 2,
+      "places": { "interieur": "cond", "fenetre": "cond", "exterieur": "cond", "balcon": "cond", "terrarium": "ok", "serre": "ok" },
+      "notes": { "interieur": "possible dans un bac humide et très lumineux", "fenetre": "possible dans un bac peu profond", "exterieur": "selon l'espèce", "balcon": "selon l'espèce", "terrarium": "bien adaptée aux espèces terrestres", "serre": "bien adaptée" } },
+    { "id": "cephalotus", "name": "Cephalotus", "url": "/cephalotus/", "level": 3,
+      "places": { "interieur": "cond", "fenetre": "cond", "exterieur": "cond", "balcon": "cond", "terrarium": "cond", "serre": "ok" },
+      "notes": { "interieur": "délicate : lumière vive mais racines fraîches", "fenetre": "délicate", "exterieur": "possible à l'abri en été", "balcon": "à l'abri des extrêmes", "terrarium": "délicate : ventilation et fraîcheur nécessaires", "serre": "bien adaptée en serre ventilée" } },
+    { "id": "heliamphora", "name": "Heliamphora", "url": "/heliamphora/", "level": 3,
+      "places": { "interieur": "no", "fenetre": "no", "exterieur": "no", "balcon": "no", "terrarium": "cond", "serre": "cond" },
+      "notes": { "interieur": "peu adaptée sans installation dédiée", "fenetre": "peu adaptée", "exterieur": "inadaptée dans la plupart des cas", "balcon": "inadaptée", "terrarium": "possible avec nuits fraîches et air très humide", "serre": "possible en serre avec nuits fraîches" } }
+  ]
+}

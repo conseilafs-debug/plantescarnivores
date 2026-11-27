@@ -1,0 +1,22 @@
+{
+  "guide":        { "label": "Guide complet",        "pillar": "/plantes-carnivores/" },
+  "debuter":      { "label": "Bien débuter",         "pillar": "/bien-debuter/" },
+  "choisir":      { "label": "Choisir sa plante",    "pillar": "/choisir-plante-carnivore/" },
+  "especes":      { "label": "Espèces",              "pillar": "/especes/" },
+  "entretien":    { "label": "Entretien",            "pillar": "/entretien-plantes-carnivores/" },
+  "eau":          { "label": "Eau",                  "pillar": "/eau-plantes-carnivores/" },
+  "arrosage":     { "label": "Arrosage",             "pillar": "/arrosage-plantes-carnivores/" },
+  "substrat":     { "label": "Substrat",             "pillar": "/substrat-plantes-carnivores/" },
+  "lumiere":      { "label": "Lumière",              "pillar": "/lumiere-plantes-carnivores/" },
+  "rempotage":    { "label": "Rempotage",            "pillar": "/rempotage-plantes-carnivores/" },
+  "hivernage":    { "label": "Hivernage",            "pillar": "/plante-carnivore-hiver/" },
+  "alimentation": { "label": "Alimentation",         "pillar": "/nourrir-plante-carnivore/" },
+  "reproduction": { "label": "Reproduction",         "pillar": "/reproduction-plantes-carnivores/" },
+  "problemes":    { "label": "Problèmes",            "pillar": "/problemes-plantes-carnivores/" },
+  "materiel":     { "label": "Matériel",             "pillar": "/materiel/" },
+  "achat":        { "label": "Guides d'achat",       "pillar": "/guides-achat/" },
+  "comparatifs":  { "label": "Comparatifs",          "pillar": "/comparatifs/" },
+  "blog":         { "label": "Blog",                 "pillar": "/blog/" },
+  "outils":       { "label": "Outils",               "pillar": "/outils/" },
+  "site":         { "label": "Le site",              "pillar": "/a-propos/" }
+}

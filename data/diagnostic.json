@@ -1,0 +1,70 @@
+{
+  "contexts": {
+    "species": { "label": "Quelle plante ?", "options": [["dionee", "Dionée"], ["sarracenia", "Sarracenia"], ["drosera", "Drosera"], ["nepenthes", "Nepenthes"], ["pinguicula", "Pinguicula"], ["autre", "Autre / je ne sais pas"]] },
+    "place": { "label": "Où est-elle ?", "options": [["fenetre", "Rebord de fenêtre"], ["lampe", "Intérieur sous lampe LED"], ["interieur", "Intérieur, loin d'une fenêtre"], ["exterieur", "Dehors (balcon, jardin)"], ["terrarium", "Terrarium ou mini-serre"]] },
+    "water": { "label": "Quelle eau ?", "options": [["pure", "Pluie, osmose ou distillée"], ["robinet", "Robinet"], ["minerale", "Eau minérale ou en bouteille"], ["inconnue", "Je ne sais pas"]] },
+    "watering": { "label": "Comment arrosez-vous ?", "options": [["soucoupe", "Soucoupe toujours remplie"], ["dessus", "Par le dessus, régulièrement"], ["irregulier", "Irrégulièrement"], ["rare", "Rarement"]] },
+    "light": { "label": "Quelle lumière ?", "options": [["faible", "Faible (pièce sans soleil direct)"], ["moyenne", "Moyenne (lumineux, peu de soleil direct)"], ["forte", "Forte (soleil direct plusieurs heures ou lampe puissante)"]] },
+    "temp": { "label": "Température", "options": [["froid", "Souvent froide (moins de 10 °C)"], ["normal", "Normale (15–25 °C)"], ["chaud", "Chaude (plus de 28 °C)"]] },
+    "period": { "label": "Période de l'année", "options": [["hiver", "Novembre à février"], ["printemps", "Mars à juin"], ["ete", "Juillet à août"], ["automne", "Septembre à octobre"]] }
+  },
+  "symptoms": [
+    { "id": "noires", "label": "Feuilles ou pièges noirs", "causes": [
+      { "t": "Vieillissement ou entrée en repos hivernal", "d": "Chez la Dionée et la Sarracenia, les anciennes feuilles noircissent naturellement, surtout de l'automne à l'hiver. Si de nouvelles feuilles saines apparaissent, ce n'est pas inquiétant.", "w": 3, "when": { "period": ["automne", "hiver"] }, "only": ["dionee", "sarracenia", "drosera"], "l": ["/dionee-noire/", "/dionee-hiver/"] },
+      { "t": "Eau trop minéralisée", "d": "L'accumulation de sels brûle les racines et fait noircir le bout des feuilles.", "w": 2, "when": { "water": ["robinet", "minerale", "inconnue"] }, "l": ["/eau-plantes-carnivores/", "/tds-conductivite-plantes-carnivores/"] },
+      { "t": "Pourriture des racines ou du collet", "d": "Un substrat qui ne s'aère pas ou une plante laissée dans une eau stagnante et chaude peut faire noircir la base.", "w": 2, "when": { "temp": ["chaud"], "place": ["terrarium"] }, "l": ["/plante-carnivore-pourrit-moisissure/"] },
+      { "t": "Substrat desséché", "d": "Une période sans eau provoque un noircissement brutal des pièges.", "w": 2, "when": { "watering": ["irregulier", "rare"] }, "l": ["/arrosage-plantes-carnivores/"] },
+      { "t": "Engrais ou matière organique dans le piège", "d": "Un insecte trop gros, de la viande ou un engrais fait noircir un piège de Dionée.", "w": 1, "only": ["dionee"], "l": ["/que-donner-a-manger-plante-carnivore/"] }
+    ]},
+    { "id": "jaunes", "label": "Feuilles jaunes", "causes": [
+      { "t": "Eau minérale ou dure", "d": "Une eau trop riche en sels provoque jaunissement et pointes brunes.", "w": 2, "when": { "water": ["robinet", "minerale", "inconnue"] }, "l": ["/eau-plantes-carnivores/"] },
+      { "t": "Substrat trop humide ou mal aéré", "d": "Un substrat saturé en permanence, surtout chez les Nepenthes et Pinguicula, étouffe les racines.", "w": 2, "when": { "watering": ["soucoupe", "dessus"] }, "only": ["nepenthes", "pinguicula", "autre"], "l": ["/nepenthes-arrosage/", "/substrat-nepenthes/"] },
+      { "t": "Lumière insuffisante", "d": "Une plante qui manque de lumière jaunit ou verdit et s'étiole.", "w": 2, "when": { "light": ["faible"], "place": ["interieur", "fenetre"] }, "l": ["/plante-carnivore-manque-de-lumiere/"] },
+      { "t": "Vieille feuille qui se renouvelle", "d": "Quelques feuilles basses qui jaunissent alors que le centre pousse sont normales.", "w": 1, "l": ["/plante-carnivore-jaunit/"] },
+      { "t": "Rempotage nécessaire", "d": "Un substrat tassé et salé depuis des années affaiblit la plante.", "w": 1, "l": ["/rempotage-plantes-carnivores/"] }
+    ]},
+    { "id": "seches", "label": "Feuilles ou pièges secs", "causes": [
+      { "t": "Substrat qui a séché", "d": "Premier suspect pour la plupart des genres. Vérifiez le poids du pot et l'humidité à 2 cm de profondeur.", "w": 3, "when": { "watering": ["irregulier", "rare", "dessus"] }, "l": ["/arrosage-plantes-carnivores/", "/plante-carnivore-pourrit-moisissure/"] },
+      { "t": "Eau minéralisée", "d": "Les pointes sèchent et brunissent à cause des sels accumulés.", "w": 2, "when": { "water": ["robinet", "minerale", "inconnue"] }, "l": ["/eau-plantes-carnivores/"] },
+      { "t": "Air trop sec ou courants d'air chauds", "d": "Surtout pour Nepenthes et Heliamphora : les bords des feuilles et des urnes sèchent.", "w": 2, "when": { "temp": ["chaud"], "place": ["interieur", "fenetre"] }, "only": ["nepenthes", "autre"], "l": ["/nepenthes-sans-urnes/"] },
+      { "t": "Repos hivernal naturel", "d": "En hiver, certaines feuilles sèchent et sont remplacées au printemps.", "w": 2, "when": { "period": ["automne", "hiver"] }, "only": ["dionee", "sarracenia", "drosera"], "l": ["/plante-carnivore-hiver/"] },
+      { "t": "Brûlure par soleil direct derrière une vitre", "d": "Après un déplacement brutal vers un soleil fort, les feuilles peuvent sécher en quelques jours.", "w": 1, "when": { "light": ["forte"], "period": ["ete", "printemps"] }, "l": ["/plante-carnivore-fenetre-plein-soleil/"] }
+    ]},
+    { "id": "pieges-ne-ferment-plus", "label": "Pièges de Dionée qui ne se ferment plus", "causes": [
+      { "t": "Piège trop vieux ou déjà usé", "d": "Un piège ne se ferme qu'un nombre limité de fois ; c'est normal qu'un vieux piège devienne lent.", "w": 3, "only": ["dionee"], "l": ["/dionee-ne-ferme-plus/"] },
+      { "t": "Température basse ou repos hivernal", "d": "Quand il fait froid, la réaction est plus lente ou absente.", "w": 2, "when": { "period": ["hiver", "automne"], "temp": ["froid"] }, "only": ["dionee"], "l": ["/dionee-hiver/"] },
+      { "t": "Manque de lumière", "d": "Une plante affaiblie réagit mal aux stimulations.", "w": 2, "when": { "light": ["faible"] }, "only": ["dionee"], "l": ["/plante-carnivore-manque-de-lumiere/"] },
+      { "t": "Stimulation insuffisante", "d": "Il faut généralement toucher deux fois un poil sensitif en quelques secondes.", "w": 1, "only": ["dionee"], "l": ["/dionee-ne-ferme-plus/"] }
+    ]},
+    { "id": "pas-de-croissance", "label": "Pas de croissance", "causes": [
+      { "t": "Lumière insuffisante", "d": "Cause la plus fréquente en intérieur : la plante ralentit et s'étiole.", "w": 3, "when": { "light": ["faible", "moyenne"], "place": ["interieur", "fenetre"] }, "l": ["/plante-carnivore-manque-de-lumiere/", "/lampe-led-plante-carnivore/"] },
+      { "t": "Période de repos", "d": "La croissance est volontairement réduite en hiver pour les genres tempérés.", "w": 2, "when": { "period": ["hiver", "automne"] }, "only": ["dionee", "sarracenia", "pinguicula"], "l": ["/plante-carnivore-hiver/"] },
+      { "t": "Eau trop minéralisée", "d": "Les racines sont bloquées, la plante ne produit presque plus de feuilles.", "w": 2, "when": { "water": ["robinet", "minerale", "inconnue"] }, "l": ["/eau-plantes-carnivores/"] },
+      { "t": "Pot ou substrat à renouveler", "d": "Un substrat tassé, trop salé ou un pot trop petit freine la pousse.", "w": 1, "l": ["/rempotage-plantes-carnivores/"] },
+      { "t": "Température inadaptée", "d": "Trop froid pour un Nepenthes, ou nuits trop chaudes pour Heliamphora.", "w": 1, "when": { "temp": ["froid", "chaud"] }, "l": ["/entretien-plantes-carnivores/"] }
+    ]},
+    { "id": "pas-de-pieges", "label": "Pas de pièges (ou petits pièges verts)", "causes": [
+      { "t": "Lumière trop faible", "d": "Les pièges demandent de l'énergie : sans lumière forte, les feuilles restent plates.", "w": 3, "when": { "light": ["faible", "moyenne"] }, "l": ["/plante-carnivore-manque-de-lumiere/"] },
+      { "t": "Saison hivernale", "d": "Chez la Dionée, les feuilles hivernales sont courtes et peu pièges.", "w": 2, "when": { "period": ["hiver", "automne"] }, "only": ["dionee"], "l": ["/dionee-hiver/"] },
+      { "t": "Stress récent (rempotage, déplacement)", "d": "Une plante reprend d'abord des racines avant de produire de nouvelles feuilles pièges.", "w": 1, "l": ["/dionee-ne-pousse-plus/"] }
+    ]},
+    { "id": "pourrit", "label": "Plante qui pourrit ou moisit", "causes": [
+      { "t": "Air confiné et humidité stagnante", "d": "En terrarium ou mini-serre fermés, la moisissure apparaît vite sur les feuilles mortes.", "w": 3, "when": { "place": ["terrarium"], "temp": ["chaud"] }, "l": ["/plante-carnivore-pourrit-moisissure/"] },
+      { "t": "Feuilles mortes laissées sur place", "d": "Les feuilles noircies se couvrent de moisissure : coupez-les proprement.", "w": 2, "when": { "period": ["hiver", "automne"] }, "l": ["/plante-carnivore-hiver/"] },
+      { "t": "Arrosage par le dessus sur le collet", "d": "L'eau stagnante au cœur de la rosette favorise la pourriture, surtout en hiver ou à froid.", "w": 2, "when": { "watering": ["dessus"], "temp": ["froid"] }, "l": ["/arrosage-plantes-carnivores/"] },
+      { "t": "Substrat saturé", "d": "Eau stagnante sans renouvellement ni aération.", "w": 1, "l": ["/plante-carnivore-pourrit-moisissure/"] }
+    ]},
+    { "id": "perd-urnes", "label": "Nepenthes qui perd ou n'a plus d'urnes", "causes": [
+      { "t": "Humidité de l'air trop faible", "d": "Les urnes en cours de formation brunissent ou n'apparaissent pas si l'air est trop sec.", "w": 3, "when": { "place": ["interieur", "fenetre"], "temp": ["chaud"] }, "only": ["nepenthes"], "l": ["/nepenthes-sans-urnes/", "/nepenthes-urnes-brunes/"] },
+      { "t": "Lumière insuffisante", "d": "Sans assez de lumière, la plante produit des feuilles mais pas d'urnes.", "w": 2, "when": { "light": ["faible"] }, "only": ["nepenthes"], "l": ["/lumiere-nepenthes-drosera/"] },
+      { "t": "Vieillissement naturel des urnes", "d": "Les urnes vivent des mois puis se dessèchent ; c'est normal si de nouvelles se forment.", "w": 2, "only": ["nepenthes"], "l": ["/nepenthes-urnes-brunes/"] },
+      { "t": "Plante récemment déplacée", "d": "Un changement de lieu ou de climat provoque souvent un arrêt temporaire.", "w": 1, "only": ["nepenthes"], "l": ["/nepenthes-sans-urnes/"] }
+    ]},
+    { "id": "plus-de-mucilage", "label": "Drosera sans mucilage (« rosée »)", "causes": [
+      { "t": "Lumière insuffisante", "d": "Le mucilage est brillant surtout sous forte lumière ; en intérieur sombre il disparaît.", "w": 3, "when": { "light": ["faible", "moyenne"] }, "only": ["drosera", "pinguicula", "autre"], "l": ["/drosera-sans-mucilage/"] },
+      { "t": "Air très sec ou chaud", "d": "Les gouttes sèchent vite en été ou près d'un chauffage.", "w": 2, "when": { "temp": ["chaud"] }, "only": ["drosera"], "l": ["/drosera-sans-mucilage/"] },
+      { "t": "Eau minéralisée", "d": "Les sels accumulés perturbent la production de mucilage.", "w": 2, "when": { "water": ["robinet", "minerale", "inconnue"] }, "only": ["drosera"], "l": ["/eau-plantes-carnivores/"] },
+      { "t": "Plante en repos ou jeune feuille", "d": "Certaines Drosera ralentissent à certaines saisons.", "w": 1, "only": ["drosera"], "l": ["/drosera-hiver/"] }
+    ]}
+  ]
+}

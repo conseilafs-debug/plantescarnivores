@@ -1,0 +1,77 @@
+{
+  "_help": "Chaque entrée décrit un TYPE de produit. Sans champ « asin », le bouton ouvre une recherche Amazon.fr (query). Pour pointer vers un produit précis, ajoutez « asin »: \"B0XXXXXXXX\" après l'avoir vérifié vous-même. Ne jamais saisir de prix, note ou avis.",
+  "lampes-led": {
+    "title": "Lampes LED pour plantes carnivores",
+    "criteria": ["Puissance réelle consommée (watts réels, pas « équivalent »)", "Spectre complet à lumière blanche ou blanc chaud/froid mélangé", "Possibilité d'accrocher la lampe à 20–40 cm du feuillage", "Minuterie pour une durée régulière de 12 à 14 h", "Chaleur dégagée et ventilation si la lampe est proche des plantes"],
+    "items": [
+      { "name": "Lampe LED horticole à spectre complet (panneau)", "category": "Éclairage", "usage": "Une ou plusieurs Dionées, Sarracenia ou Drosera cultivées en intérieur sur une étagère.", "features": ["Surface d'éclairage homogène", "Lumière blanche ou spectre complet", "Support de suspension réglable"], "pros": ["Couvre bien plusieurs pots", "Hauteur réglable selon la plante"], "cons": ["Puissance annoncée parfois très théorique : vérifiez les watts réels"], "query": "lampe led horticole spectre complet plantes" },
+      { "name": "Ampoule LED à spectre complet avec douille et réflecteur", "category": "Éclairage", "usage": "Une seule plante ou un petit groupe, avec un luminaire déjà disponible.", "features": ["Culot E27 courant", "Lumière blanche", "Réflecteur pour concentrer le flux"], "pros": ["Économique à tester", "Facile à installer"], "cons": ["Faisceau étroit : couvre peu de surface"], "query": "ampoule led spectre complet plante e27" },
+      { "name": "Barre ou ruban LED pour étagère ou terrarium", "category": "Éclairage", "usage": "Plantes de petite taille (Drosera, Pinguicula) sur étagère ou en mini-serre.", "features": ["Format allongé", "Faible hauteur", "Souvent dimmable"], "pros": ["S'intègre dans un meuble ou un terrarium"], "cons": ["Souvent insuffisant pour une Dionée ou une Sarracenia seule"], "query": "barre led horticole étagère plantes" },
+      { "name": "Programmateur (minuterie) électrique", "category": "Accessoire d'éclairage", "usage": "Garder une durée d'éclairage régulière sans y penser.", "features": ["Programmation jour/nuit", "Compatible avec la puissance de la lampe"], "pros": ["Régularité", "Utile pour gérer le raccourcissement des jours en hiver"], "cons": ["Vérifier que sa puissance admissible couvre la lampe"], "query": "programmateur minuterie prise électrique" }
+    ]
+  },
+  "conductimetres-tds": {
+    "title": "Testeurs TDS et conductimètres",
+    "criteria": ["Lecture en ppm (TDS) et/ou en µS/cm (conductivité)", "Compensation de température", "Possibilité d'étalonnage", "Plage de mesure adaptée aux eaux très peu minéralisées (0–1000 ppm suffit)"],
+    "items": [
+      { "name": "Testeur TDS de poche (type stylo)", "category": "Mesure de l'eau", "usage": "Vérifier rapidement l'eau d'osmose, l'eau de pluie ou l'eau du robinet.", "features": ["Affichage numérique", "Compensation de température le plus souvent", "Compact"], "pros": ["Peu coûteux", "Suffisant pour contrôler une eau peu minéralisée"], "cons": ["Précision variable ; à vérifier régulièrement dans une eau de référence"], "query": "testeur tds mètre eau" },
+      { "name": "Conductimètre/TDS-mètre étalonnable", "category": "Mesure de l'eau", "usage": "Suivi plus fin d'un osmoseur ou d'un stockage de pluie.", "features": ["Étalonnage manuel ou automatique", "Mesure EC et TDS", "Étui de protection"], "pros": ["Mesure plus fiable dans la durée"], "cons": ["Étalonnage à refaire de temps en temps"], "query": "conductimètre ec tds étalonnage" }
+    ]
+  },
+  "osmoseurs": {
+    "title": "Osmoseurs et accessoires pour l'eau pure",
+    "criteria": ["Débit journalier suffisant pour votre nombre de pots", "Rapport entre eau produite et eau rejetée", "Disponibilité des cartouches de rechange", "Place disponible sous l'évier ou en réservoir"],
+    "items": [
+      { "name": "Osmoseur domestique à membrane (3 à 5 étages)", "category": "Eau", "usage": "Produire régulièrement de l'eau pure pour une collection de plantes.", "features": ["Pré-filtres + membrane", "Raccord sur arrivée d'eau", "Réservoir optionnel"], "pros": ["Eau très peu minéralisée en continu"], "cons": ["Rejette de l'eau ; installation et entretien à prévoir"], "query": "osmoseur domestique sous évier" },
+      { "name": "Bidon alimentaire avec robinet pour stocker l'eau", "category": "Stockage", "usage": "Garder l'eau de pluie ou d'osmose prête à l'emploi.", "features": ["Plastique alimentaire", "Robinet", "Opaque ou stocké à l'ombre"], "pros": ["Évite de produire l'eau au dernier moment"], "cons": ["Utiliser l'eau en quelques jours à semaines pour limiter les algues"], "query": "bidon alimentaire 20 litres robinet" }
+    ]
+  },
+  "pots": {
+    "title": "Pots, soucoupes et cache-pots",
+    "criteria": ["Matière inerte (plastique) plutôt que terre cuite poreuse", "Trous de drainage", "Hauteur adaptée aux racines (pot profond pour Sarracenia, Drosophyllum)", "Soucoupe sans fuite et assez profonde pour 2–3 cm d'eau"],
+    "items": [
+      { "name": "Pots plastiques ronds ou carrés à trous de drainage", "category": "Pots", "usage": "Dionée, Drosera, Pinguicula, jeunes plants.", "features": ["Plastique inerte", "Diamètre 10–14 cm courant", "Trous au fond"], "pros": ["Ne libèrent pas de minéraux", "Faciles à nettoyer"], "cons": ["Moins décoratifs : prévoir un cache-pot"], "query": "pot plastique rond 12 cm drainage" },
+      { "name": "Pots hauts (type pot profond)", "category": "Pots", "usage": "Sarracenia et plantes à racines longues.", "features": ["Hauteur supérieure au diamètre", "Trous de drainage"], "pros": ["Accueillent un système racinaire développé"], "cons": ["Plus lourds une fois humides"], "query": "pot haut plastique plante profond" },
+      { "name": "Soucoupes profondes en plastique", "category": "Soucoupes", "usage": "Arrosage par le bas, réserve d'eau pure.", "features": ["Bord haut", "Diamètre légèrement supérieur au pot"], "pros": ["Retient 2–3 cm d'eau"], "cons": ["Eau à renouveler pour limiter les algues"], "query": "soucoupe plastique profonde plante" },
+      { "name": "Cache-pot décoratif", "category": "Cache-pots", "usage": "Habiller un pot plastique dans un salon.", "features": ["Étanche de préférence", "Dimensionné pour le pot"], "pros": ["Esthétique"], "cons": ["Ne pas laisser l'eau stagner autour du pot sans contrôle"], "query": "cache-pot étanche plastique intérieur" }
+    ]
+  },
+  "terrariums": {
+    "title": "Mini-serres, terrariums et ventilation",
+    "criteria": ["Ventilation réglable (bouches ou couvercle entrouvert)", "Hauteur adaptée à la plante adulte", "Compatibilité avec l'éclairage prévu", "Matériau facile à nettoyer"],
+    "items": [
+      { "name": "Mini-serre d'intérieur avec couvercle ventilé", "category": "Mini-serre", "usage": "Semis, boutures, jeunes plants, Drosera et Pinguicula.", "features": ["Couvercle transparent", "Aérations"], "pros": ["Humidité plus stable"], "cons": ["Risque de moisissures sans aération"], "query": "mini serre intérieur semis couvercle ventilé" },
+      { "name": "Terrarium en verre ou en acrylique avec ventilation", "category": "Terrarium", "usage": "Utricularia, Heliamphora, Nepenthes de petite taille, avec éclairage dédié.", "features": ["Panneaux ventilés", "Accès par la face avant ou le dessus"], "pros": ["Climat plus maîtrisé"], "cons": ["Surchauffe possible sous une lampe : prévoir ventilation"], "query": "terrarium plantes ventilation verre" },
+      { "name": "Mini-ventilateur silencieux (USB ou 12 V)", "category": "Ventilation", "usage": "Renouveler l'air d'un terrarium ou d'une étagère fermée.", "features": ["Faible bruit", "Alimentation USB ou 12 V"], "pros": ["Limite moisissures et stagnation"], "cons": ["Un flux trop fort dessèche les feuilles"], "query": "mini ventilateur usb silencieux terrarium" }
+    ]
+  },
+  "hygro-thermo": {
+    "title": "Hygromètres et thermomètres",
+    "criteria": ["Mémoire des minimum et maximum", "Lecture facile et sonde déportée si besoin", "Précision correcte à vérifier avec un second appareil", "Pile facile à changer"],
+    "items": [
+      { "name": "Thermo-hygromètre numérique avec mémoire min/max", "category": "Mesure du climat", "usage": "Suivre les écarts jour/nuit d'un terrarium ou d'un rebord de fenêtre.", "features": ["Température + humidité", "Mémoire min/max"], "pros": ["Repère les nuits trop chaudes ou trop froides"], "cons": ["Précision d'humidité variable"], "query": "thermo hygromètre numérique min max" },
+      { "name": "Thermomètre min/max avec sonde", "category": "Mesure du climat", "usage": "Contrôler l'hivernage d'une Dionée ou d'une Sarracenia.", "features": ["Sonde fine", "Enregistrement min/max"], "pros": ["Montre si la température passe sous 0 °C ou au-dessus de 15 °C"], "cons": ["À placer près des plantes, pas au milieu de la pièce"], "query": "thermomètre minimum maximum sonde" }
+    ]
+  },
+  "substrats": {
+    "title": "Substrats et composants",
+    "criteria": ["Composition sans engrais, sans chaux, sans « agent mouillant » ou additifs", "Tourbe blonde de sphaigne pour la base du mélange", "Perlite lavée ou sable siliceux lavé pour l'aération", "Sphaigne séchée pour Nepenthes, semis ou couverture"],
+    "items": [
+      { "name": "Tourbe blonde de sphaigne sans engrais", "category": "Tourbe", "usage": "Base des mélanges pour Dionée, Sarracenia, Drosera, Pinguicula.", "features": ["Étiquette « sans engrais »", "pH acide", "Fibres moyennes à grossières"], "pros": ["Retient l'humidité tout en restant acide"], "cons": ["Certains sacs sont enrichis : lire la composition"], "query": "tourbe blonde sans engrais sphaigne" },
+      { "name": "Perlite horticole", "category": "Perlite", "usage": "Alléger le mélange et améliorer l'aération.", "features": ["Granulométrie moyenne à grosse", "Sans additifs"], "pros": ["Léger, propre"], "cons": ["Remonte à la surface lors des arrosages par le haut"], "query": "perlite horticole sac" },
+      { "name": "Sable siliceux lavé (quartz)", "category": "Sable", "usage": "Alternative ou complément à la perlite.", "features": ["Sable de quartz sans calcaire", "Lavé"], "pros": ["Lest, bon drainage"], "cons": ["Évitez le sable de plage, de chantier ou calcaire"], "query": "sable de quartz siliceux lavé plantes" },
+      { "name": "Sphaigne séchée (mousse)", "category": "Sphaigne", "usage": "Nepenthes, semis, couverture de pot, Heliamphora.", "features": ["Fibres longues", "Sans additif"], "pros": ["Retient l'eau tout en restant aérée"], "cons": ["Qualité très variable selon l'origine"], "query": "sphaigne mousse séchée plantes carnivores" },
+      { "name": "Substrat « spécial plantes carnivores » prêt à l'emploi", "category": "Substrat prêt à l'emploi", "usage": "Dépanner pour un premier rempotage.", "features": ["Composition indiquée", "Sans engrais"], "pros": ["Pratique"], "cons": ["Composition à contrôler : tourbe, perlite/sable, pas de compost"], "query": "terreau plantes carnivores sans engrais" }
+    ]
+  },
+  "accessoires": {
+    "title": "Accessoires pratiques",
+    "criteria": ["Pièces qui n'ajoutent pas de minéraux à l'eau", "Compatibles avec de l'eau pure", "Simples à nettoyer"],
+    "items": [
+      { "name": "Arrosoir à pomme fine ou petit arrosoir à long bec", "category": "Arrosage", "usage": "Arroser par le haut sans tasser le substrat.", "features": ["Pomme fine", "Contenance 1–2 L"], "pros": ["Précision"], "cons": ["Réserver l'arrosoir à l'eau pure"], "query": "arrosoir 1 litre long bec pomme fine" },
+      { "name": "Pulvérisateur à jet fin", "category": "Pulvérisation", "usage": "Humidifier légèrement semis et boutures.", "features": ["Brume fine", "Réservoir de 0,5 à 1 L"], "pros": ["Utile pour les semis"], "cons": ["Brumiser régulièrement les plantes adultes est rarement utile"], "query": "pulvérisateur brume fine 1 litre" },
+      { "name": "Pincettes de précision", "category": "Alimentation", "usage": "Déposer un petit insecte dans un piège de Dionée.", "features": ["Pointes fines", "Acier"], "pros": ["Pas de contact des doigts avec le piège"], "cons": ["Rarement nécessaire pour une plante dehors"], "query": "pincette précision inox" },
+      { "name": "Étagère métallique avec plateaux", "category": "Support", "usage": "Installer plusieurs plantes sous une lampe.", "features": ["Réglable en hauteur", "Plateaux nettoyables"], "pros": ["Gain de place"], "cons": ["Surveiller les fuites sur les niveaux inférieurs"], "query": "étagère métallique réglable plantes lampe" }
+    ]
+  }
+}

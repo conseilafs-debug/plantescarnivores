@@ -1,0 +1,128 @@
+{
+  "hero-plantes-carnivores": {
+    "w": 1200,
+    "h": 600,
+    "alt": "Illustration botanique de cinq plantes carnivores sur une tourbière : Sarracenia, Dionée, Pinguicula, Nepenthes et Drosera",
+    "caption": ""
+  },
+  "types-plantes-carnivores": {
+    "w": 800,
+    "h": 500,
+    "alt": "Illustration comparative de cinq plantes carnivores : Dionée, Sarracenia, Drosera, Nepenthes et Pinguicula, avec leur type de piège",
+    "caption": "Cinq plantes, cinq stratégies de capture : leurs besoins de culture sont tous différents."
+  },
+  "anatomie-dionee": {
+    "w": 800,
+    "h": 500,
+    "alt": "Schéma de l'anatomie d'une Dionée : piège à deux lobes avec cils et poils sensitifs, pétiole, rosette, rhizome et racines",
+    "caption": "Anatomie d'une Dionée : une rosette de feuilles-pièges, un petit rhizome et des racines peu développées."
+  },
+  "arrosage-dionee-soucoupe": {
+    "w": 800,
+    "h": 500,
+    "alt": "Illustration montrant comment arroser une Dionée par capillarité : pot en coupe dans une soucoupe contenant un à deux centimètres d'eau pure",
+    "caption": "Arrosage par le bas : la soucoupe garde 1 à 2 cm d'eau pure en saison de croissance."
+  },
+  "substrat-plante-carnivore": {
+    "w": 800,
+    "h": 500,
+    "alt": "Illustration des composants d'un substrat pour plantes carnivores : tourbe blonde, perlite, sable de quartz et sphaigne",
+    "caption": "Les composants d'un substrat de plante carnivore : tous pauvres en éléments nutritifs."
+  },
+  "hivernage-dionee-cycle": {
+    "w": 800,
+    "h": 500,
+    "alt": "Illustration du cycle saisonnier d'une Dionée : croissance au printemps, plein soleil l'été, ralentissement à l'automne et repos hivernal frais",
+    "caption": "Le cycle de la Dionée : une période de repos frais en hiver fait partie de sa culture."
+  },
+  "dionee": {
+    "w": 800,
+    "h": 500,
+    "alt": "Illustration d'une Dionée en pot avec ses pièges à deux lobes dentés",
+    "caption": "Dionée (Dionaea muscipula) — illustration originale"
+  },
+  "sarracenia": {
+    "w": 800,
+    "h": 500,
+    "alt": "Illustration de Sarracenia aux longues urnes dressées veinées de rouge",
+    "caption": "Sarracenia (Sarracenia spp.) — illustration originale"
+  },
+  "drosera": {
+    "w": 800,
+    "h": 500,
+    "alt": "Illustration d'un Drosera aux feuilles garnies de tentacules brillants",
+    "caption": "Drosera (Drosera capensis) — illustration originale"
+  },
+  "nepenthes": {
+    "w": 800,
+    "h": 500,
+    "alt": "Illustration d'un Nepenthes avec une urne suspendue à une vrille",
+    "caption": "Nepenthes (Nepenthes × ventrata) — illustration originale"
+  },
+  "pinguicula": {
+    "w": 800,
+    "h": 500,
+    "alt": "Illustration d'une Pinguicula en rosette avec une fleur violette",
+    "caption": "Pinguicula (Pinguicula moranensis) — illustration originale"
+  },
+  "cephalotus": {
+    "w": 800,
+    "h": 500,
+    "alt": "Illustration de petites urnes côtelées de Cephalotus",
+    "caption": "Cephalotus (Cephalotus follicularis) — illustration originale"
+  },
+  "heliamphora": {
+    "w": 800,
+    "h": 500,
+    "alt": "Illustration d'Heliamphora, urnes en entonnoir surmontées d'un petit couvercle",
+    "caption": "Heliamphora (Heliamphora spp.) — illustration originale"
+  },
+  "autres-plantes-carnivores": {
+    "w": 800,
+    "h": 500,
+    "alt": "Illustration de cinq autres plantes carnivores : Utricularia, Cephalotus, Heliamphora, Darlingtonia et Drosophyllum",
+    "caption": "Plantes carnivores moins courantes : plus exigeantes ou plus spécialisées."
+  },
+  "lumiere-lampe-led-distance": {
+    "w": 800,
+    "h": 500,
+    "alt": "Illustration d'une lampe LED suspendue au-dessus de plantes carnivores avec sa distance réglable et une durée d'éclairage quotidienne",
+    "caption": "Sous LED : une lampe à spectre complet, une hauteur à ajuster et une durée régulière."
+  },
+  "rempotage-etapes": {
+    "w": 800,
+    "h": 500,
+    "alt": "Illustration en quatre étapes du rempotage d'une plante carnivore : sortir la plante, rincer les racines, préparer un substrat neuf, installer et arroser",
+    "caption": "Les quatre étapes d'un rempotage réussi."
+  },
+  "eau-plantes-carnivores": {
+    "w": 800,
+    "h": 500,
+    "alt": "Illustration comparant les types d'eau pour plantes carnivores : pluie, osmosée et distillée adaptées, robinet à mesurer, minérale et adoucisseur déconseillées",
+    "caption": "Types d'eau : pluie, osmose et distillée sont adaptées ; robinet à mesurer ; minérale et adoucisseur à éviter."
+  },
+  "reproduction-plantes-carnivores": {
+    "w": 800,
+    "h": 500,
+    "alt": "Illustration de quatre méthodes de reproduction des plantes carnivores : division, semis, bouture de feuille et bouture de tige",
+    "caption": "Division, semis, boutures de feuille et de tige : quelle méthode pour quel genre."
+  },
+  "diagnostic-plante-carnivore": {
+    "w": 800,
+    "h": 500,
+    "alt": "Illustration d'une loupe au-dessus d'une Dionée avec la liste des points à vérifier : eau, lumière, substrat, température, arrosage et saison",
+    "caption": "Avant de conclure : recoupez eau, lumière, substrat, température, arrosage et saison."
+  },
+  "materiel-plantes-carnivores": {
+    "w": 800,
+    "h": 500,
+    "alt": "Illustration du matériel utile pour cultiver des plantes carnivores : pot et soucoupe, lampe LED, testeur TDS, thermo-hygromètre, pulvérisateur et bidon d'eau",
+    "caption": "Le matériel de base : pot, éclairage, mesure de l'eau et du climat, eau pure."
+  },
+  "nourrir-dionee-insecte": {
+    "w": 800,
+    "h": 500,
+    "alt": "Illustration montrant la taille d'une proie adaptée dans un piège de Dionée, environ un tiers de la taille du piège",
+    "caption": "Une proie d'environ un tiers de la taille du piège : pas de viande, pas de gros insectes."
+  }
+}

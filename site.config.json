@@ -1,0 +1,58 @@
+{
+  "name": "Plantes Carnivores",
+  "shortName": "Plantes Carnivores",
+  "tagline": "Le guide pratique français pour comprendre, choisir, cultiver et entretenir les plantes carnivores.",
+  "fallbackUrl": "https://plantes-carnivores.pages.dev",
+  "lang": "fr",
+  "locale": "fr_FR",
+  "amazon": { "tag": "amalys-21", "host": "www.amazon.fr" },
+  "author": { "name": "La rédaction Plantes Carnivores", "url": "/a-propos/" },
+  "contactEmail": "contact@athena-office.fr",
+  "published": "2026-11-27",
+  "nav": [
+    { "label": "Accueil", "url": "/" },
+    { "label": "Bien débuter", "url": "/bien-debuter/" },
+    { "label": "Espèces", "url": "/especes/" },
+    { "label": "Entretien", "url": "/entretien-plantes-carnivores/" },
+    { "label": "Eau & arrosage", "url": "/eau-plantes-carnivores/" },
+    { "label": "Substrat", "url": "/substrat-plantes-carnivores/" },
+    { "label": "Lumière", "url": "/lumiere-plantes-carnivores/" },
+    { "label": "Rempotage", "url": "/rempotage-plantes-carnivores/" },
+    { "label": "Reproduction", "url": "/reproduction-plantes-carnivores/" },
+    { "label": "Problèmes", "url": "/problemes-plantes-carnivores/" },
+    { "label": "Matériel", "url": "/materiel/" },
+    { "label": "Guides d'achat", "url": "/guides-achat/" },
+    { "label": "Blog", "url": "/blog/" }
+  ],
+  "footer": {
+    "Explorer": [
+      { "label": "Accueil", "url": "/" },
+      { "label": "Espèces", "url": "/especes/" },
+      { "label": "Entretien", "url": "/entretien-plantes-carnivores/" },
+      { "label": "Eau", "url": "/eau-plantes-carnivores/" },
+      { "label": "Substrat", "url": "/substrat-plantes-carnivores/" },
+      { "label": "Problèmes", "url": "/problemes-plantes-carnivores/" },
+      { "label": "Matériel", "url": "/materiel/" },
+      { "label": "Blog", "url": "/blog/" }
+    ],
+    "Outils gratuits": [
+      { "label": "Quelle plante choisir ?", "url": "/outils/quelle-plante-carnivore/" },
+      { "label": "Ma plante a un problème", "url": "/ma-plante-a-un-probleme/" },
+      { "label": "Volume de pot", "url": "/outils/volume-pot/" },
+      { "label": "Mélange de substrat", "url": "/outils/melange-substrat/" },
+      { "label": "Éclairage", "url": "/outils/eclairage/" },
+      { "label": "FAQ", "url": "/faq/" },
+      { "label": "Plan du site", "url": "/plan-du-site/" }
+    ],
+    "Le site": [
+      { "label": "À propos", "url": "/a-propos/" },
+      { "label": "Notre méthode éditoriale", "url": "/methode-editoriale/" },
+      { "label": "Sources", "url": "/sources/" },
+      { "label": "Contact", "url": "/contact/" },
+      { "label": "Mentions légales", "url": "/mentions-legales/" },
+      { "label": "Confidentialité", "url": "/confidentialite/" },
+      { "label": "Cookies", "url": "/cookies/" },
+      { "label": "Affiliation", "url": "/affiliation/" }
+    ]
+  }
+}

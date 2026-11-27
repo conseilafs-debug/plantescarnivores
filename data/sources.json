@@ -1,0 +1,13 @@
+{
+  "icps-dionaea": { "title": "ICPS — Growing Dionaea (Venus flytrap)", "url": "https://carnivorousplants.org/node/58", "org": "International Carnivorous Plant Society" },
+  "icps-sarracenia": { "title": "ICPS — Growing Sarracenia", "url": "https://carnivorousplants.org/node/140", "org": "International Carnivorous Plant Society" },
+  "icps-species-sarracenia": { "title": "ICPS — Grow Sarracenia (North American pitcher plant)", "url": "https://species.carnivorousplants.org/Grow/Sarracenia.php", "org": "International Carnivorous Plant Society" },
+  "rhs-guide": { "title": "RHS — How to grow carnivorous plants", "url": "https://www.rhs.org.uk/plants/types/carnivorous/growing-guide", "org": "Royal Horticultural Society" },
+  "rhs-venus": { "title": "RHS — Venus fly trap", "url": "https://www.rhs.org.uk/plants/venus-fly-trap", "org": "Royal Horticultural Society" },
+  "rhs-drosera-slackii": { "title": "RHS — Drosera slackii (fiche plante)", "url": "https://www.rhs.org.uk/plants/87823/drosera-slackii/details", "org": "Royal Horticultural Society" },
+  "usbg": { "title": "United States Botanic Garden — Cultivating carnivorous plants", "url": "https://www.usbg.gov/cultivating-carnivorous-plants", "org": "United States Botanic Garden" },
+  "nybg": { "title": "New York Botanical Garden — Advice on growing and caring for a Venus flytrap", "url": "https://libanswers.nybg.org/faq/222875", "org": "New York Botanical Garden" },
+  "clemson": { "title": "Clemson HGIC — Creating an indoor carnivorous wetland terrarium", "url": "https://hgic.clemson.edu/factsheet/creating-an-indoor-carnivorous-wetland-terrarium-a-step-by-step-guide/", "org": "Clemson Cooperative Extension" },
+  "cc-care": { "title": "California Carnivores — Care sheet", "url": "https://www.californiacarnivores.com/pages/care-sheet", "org": "California Carnivores (pépiniériste spécialisé)" },
+  "cc-general": { "title": "California Carnivores — General carnivorous plant growing tips", "url": "https://www.californiacarnivores.com/blogs/growing-tips/76003845-general-carnivorous-plant-growing-tips", "org": "California Carnivores (pépiniériste spécialisé)" }
+}
