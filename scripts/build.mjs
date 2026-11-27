@@ -25,7 +25,8 @@ const chooser = J('data/chooser.json');
 const diagnostic = J('data/diagnostic.json');
 const sourcesData = J('data/sources.json');
 
-const SITE = (process.env.SITE_URL || process.env.CF_PAGES_URL || cfg.fallbackUrl).replace(/\/+$/, '');
+// SITE_URL prioritaire ; sinon l'adresse stable du projet (CF_PAGES_URL est propre à chaque déploiement : on ne l'utilise pas)
+const SITE = (process.env.SITE_URL || cfg.fallbackUrl).replace(/\/+$/, '');
 const abs = (u) => SITE + u;
 const warnings = [];
 const errors = [];

@@ -2,7 +2,7 @@
   "name": "Plantes Carnivores",
   "shortName": "Plantes Carnivores",
   "tagline": "Le guide pratique français pour comprendre, choisir, cultiver et entretenir les plantes carnivores.",
-  "fallbackUrl": "https://plantes-carnivores.pages.dev",
+  "fallbackUrl": "https://plantescarnivores.pages.dev",
   "lang": "fr",
   "locale": "fr_FR",
   "amazon": { "tag": "amalys-21", "host": "www.amazon.fr" },

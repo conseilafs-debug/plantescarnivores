@@ -24,7 +24,7 @@ Node 18 ou plus. Aucune installation (`npm install` inutile).
    - **Build command** : `node scripts/build.mjs`
    - **Build output directory** : `dist`
    - Variable d'environnement (facultative) : `NODE_VERSION` = `20` (un fichier `.node-version` est déjà fourni).
-4. Après le premier déploiement, le site est disponible sur `https://<projet>.pages.dev`. L'URL de base est lue automatiquement (`CF_PAGES_URL`) pour les balises canoniques, le sitemap, le RSS et Open Graph.
+4. Après le premier déploiement, le site est disponible sur `https://<projet>.pages.dev`. L'URL de base (canoniques, sitemap, RSS, Open Graph) vient de la variable `SITE_URL`, sinon de `fallbackUrl` dans `site.config.json` (actuellement `https://plantescarnivores.pages.dev`).
 5. **Nom de domaine** : aucun n'est configuré. Quand vous en aurez un : Pages → *Custom domains*, puis ajoutez la variable `SITE_URL` = `https://votre-domaine.fr` (sans slash final) et redéployez. Mettez aussi à jour le placeholder dans les mentions légales (voir §8).
 
 ## 3. Structure
